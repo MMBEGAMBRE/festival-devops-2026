@@ -9,7 +9,7 @@ def festival():
         "festival": "Pacific DevOps Music Fest",
         "fecha": "15-08-2026",
         "artistas": [
-            "Imagine Dragons",
+            "Imagine Dragons",-{}
             "Coldplay",
             "Dua Lipa",
             "The Weeknd"

@@ -9,7 +9,7 @@ def festival():
         "festival": "Pacific DevOps Music Fest",
         "fecha": "15-08-2026",
         "artistas": [
-            "Imagine Dragons",-{}
+            "Imagine Dragons",
             "Coldplay",
             "Dua Lipa",
             "The Weeknd"
@@ -17,6 +17,13 @@ def festival():
     }
 
     return jsonify(datos)
+
+# NUEVA RUTA
+@app.route('/api/saludo')
+def saludo():
+    return jsonify({
+        "mensaje": "Bienvenido al Pacific DevOps Music Fest"
+    })
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
